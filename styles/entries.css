@@ -1,0 +1,115 @@
+@import "/shared.css";
+
+.card {
+  background: white;
+  padding: 2rem;
+  margin-bottom: 2rem;
+  border-radius: 12px;
+}
+
+.content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  margin: 1rem 0 3rem 0;
+}
+
+.content h1 {
+  font-size: max(1.5rem, 24px);
+  color: #333333;
+  font-weight: 600;
+  font-family: "Open Sans", sans-serif;
+}
+
+.content-btns {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+}
+
+.content-btns a {
+  padding: 10px 20px;
+  margin: 5px;
+  background-color: transparent;
+  border: 1px solid #333333;
+  text-decoration: none;
+  color: #333333;
+  cursor: pointer;
+  border-radius: 25px;
+  transition: 0.2s all ease-in-out;
+}
+
+.content-btns a:hover {
+  background-color: #333333;
+  color: white;
+  transition: 0.2s all ease-in-out;
+}
+
+.content-btns a.active {
+  background-color: #333333;
+  color: white;
+}
+
+form {
+  display: grid;
+  gap: 1.25rem;
+  width: 100%;
+}
+
+label {
+  font-size: Max(1rem, 16px);
+  font-weight: 400;
+  font-weight: 500;
+  color: #333333;
+  margin-bottom: 5px;
+  display: block;
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  padding: 0.25rem 1.25rem;
+  border: 1px solid #333333;
+  border-radius: 8px;
+  box-sizing: border-box;
+  height: 3rem;
+}
+
+button.btn {
+  background-color: #333333;
+  color: white;
+  border: none;
+  padding: 1.5rem;
+  font-size: Max(1rem, 16px);
+  font-weight: 400;
+  cursor: pointer;
+  border-radius: 8px;
+  width: 100%;
+  transition: all 0.3s ease-in-out;
+}
+
+button.btn:hover {
+  background-color: transparent;
+  color: #333333;
+  border: 1px solid #333333;
+  transition: all 0.3s ease-in-out;
+}
+
+.msg {
+  padding: 15px;
+  margin-bottom: 20px;
+  border-radius: 4px;
+  text-align: center;
+}
+
+.success {
+  background-color: #d4edda;
+  color: #155724;
+}
+
+.error {
+  background-color: #f8d7da;
+  color: #721c24;
+}
